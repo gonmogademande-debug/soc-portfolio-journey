@@ -9,6 +9,7 @@
 *   [Script d'analyse de logs SOC (Bash)](detect_attacks.sh)
 *   [Script de Threat Hunting (IOC)](threat_hunt.sh)
 *   [Rapport d'analyse de trafic réseau](rapport_reseau.md)
+*   [Script Python : IOC Checker (Vérificateur d'IP)](ioc_checker.py)
 
 ### ⚔️ Sécurité Offensive (Tests d'intrusion & Vulnérabilités)
 *   [Rapport d'investigation : Injection de commande (PHP)](rapport_php2shell.md)
